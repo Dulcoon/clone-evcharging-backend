@@ -2,14 +2,8 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-use Database\Seeders\RefChargingConnectorSeeder;
-use Database\Seeders\RefChargingSessionStatusSeeder;
-use Database\Seeders\RefChargingStatusSeeder;
-use Database\Seeders\RefMemberTierSeeder;
-use Database\Seeders\RefTransactionStatusSeeder;
 
 class DatabaseSeeder extends Seeder
 {
@@ -22,11 +16,19 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             LaratrustSeeder::class,
+            UserSeeder::class,
             RefChargingStatusSeeder::class,
             RefChargingConnectorSeeder::class,
             RefMemberTierSeeder::class,
             RefTransactionStatusSeeder::class,
             RefChargingSessionStatusSeeder::class,
+            MemberSeeder::class,
+            ChargingStationSeeder::class,
+            VoucherSeeder::class,
+            TransactionSeeder::class,
+            ChargingSessionHistorySeeder::class,
+            MenuSeeder::class,
+            SystemConfigurationSeeder::class,
         ]);
     }
 }
